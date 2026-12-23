@@ -43,7 +43,7 @@
     heroSub: '17-year-old full-stack developer with 3+ years of hands-on experience designing and shipping complete web applications from UI to database.',
     aboutP1: 'I’m Muhammad Umer, a 17-year-old freelance full-stack web developer (12th pass) with 3 years of experience crafting end-to-end web products—covering responsive interfaces, backend APIs, databases, and cloud deployment.',
     aboutP2: 'Right now, I’m building a full-scale e-commerce platform with clean architecture, smooth interactions, and fast performance ahead of its public launch.',
-    email: 'uumerarif913@gmail.com',
+    email: 'umerarif913@gmail.com',
     phone: '',
     githubUser: 'uumerarif389-bit',
     githubUrl: 'https://github.com/uumerarif389-bit',
