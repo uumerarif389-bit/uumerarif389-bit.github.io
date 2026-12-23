@@ -659,7 +659,7 @@
   });
 
   // =========================================================================
-  // 8. CONTACT MODAL & FORMSUBMIT.CO AJAX
+  // 8. CONTACT MODAL & WEB3FORMS API
   // =========================================================================
   var contactModal = d.getElementById('contactModal');
   function openContact() {
@@ -679,6 +679,7 @@
     }
   });
 
+  var WEB3FORMS_KEY = '52743a9a-24fe-4e86-910f-54e638da0ea1';
   var cStatus = d.getElementById('cStatus');
   var cSubmitBtn = d.getElementById('cSubmitBtn');
 
@@ -694,32 +695,33 @@
     cStatus.style.display = 'none';
 
     try {
-      var res = await fetch('https://formsubmit.co/ajax/' + encodeURIComponent(siteData.email), {
+      var res = await fetch('https://api.web3forms.com/submit', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
         body: JSON.stringify({
+          access_key: WEB3FORMS_KEY,
           name: nameVal,
           email: emailVal,
           message: msgVal,
-          _subject: 'New Portfolio Message from ' + nameVal,
-          _captcha: 'false'
+          subject: 'New Portfolio Message from ' + nameVal,
+          from_name: 'Muhammad Umer Portfolio'
         })
       });
       var data = await res.json();
-      if (res.ok && (data.success === 'true' || data.success === true)) {
+      if (res.ok && data.success) {
         form.reset();
         contactModal.classList.remove('open');
         contactModal.setAttribute('aria-hidden', 'true');
         showToast('Message sent to ' + siteData.email + '!');
       } else {
         cStatus.style.display = 'block';
-        cStatus.style.color = '#fbbf24';
-        cStatus.textContent = data.message || 'Please check your Gmail to activate FormSubmit on the first submission.';
+        cStatus.style.color = '#f87171';
+        cStatus.textContent = data.message || 'Could not send message. Please try again.';
       }
     } catch (err) {
       cStatus.style.display = 'block';
       cStatus.style.color = '#f87171';
-      cStatus.textContent = 'Network error. Email ' + siteData.email + ' directly (note: FormSubmit works on live HTTPS sites).';
+      cStatus.textContent = 'Network error. Please email ' + siteData.email + ' directly.';
     } finally {
       cSubmitBtn.disabled = false;
       cSubmitBtn.textContent = 'Send Message →';
@@ -860,7 +862,7 @@
     projects: ['Projects Manager', 'Add new projects, set live/GitHub URLs, reorder, or remove items.'],
     skills: ['Skills & Tech Stack', 'Manage technologies shown in your filterable stack & marquee.'],
     timeline: ['Journey & Timeline', 'Add, edit, or reorder your education & experience milestones.'],
-    contact: ['Contact & Social', 'Update your email (syncs with FormSubmit), phone, and links.']
+    contact: ['Contact & Social', 'Update your email (syncs with Web3Forms), phone, and links.']
   };
 
   function switchAdminPane(paneName) {
