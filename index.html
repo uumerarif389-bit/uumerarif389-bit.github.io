@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Muhammad Umer — Freelance Full-Stack Developer</title>
+
+<!-- SEO Meta Tags -->
+<meta name="description" content="Muhammad Umer is a 17-year-old freelance full-stack web developer with 3+ years of experience building modern, responsive web apps, REST APIs, and scalable backends.">
+<meta name="keywords" content="Muhammad Umer, Freelance Full-Stack Developer, Web Developer, React, Node.js, Express, MongoDB, Portfolio, Pakistan">
+<meta name="author" content="Muhammad Umer">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://uumerarif389-bit.github.io/">
+
+<!-- Open Graph / Social Sharing -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Muhammad Umer — Freelance Full-Stack Developer">
+<meta property="og:description" content="Full-stack web applications from responsive UI to APIs, databases, and cloud deployment.">
+<meta property="og:url" content="https://uumerarif389-bit.github.io/">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Muhammad Umer — Freelance Full-Stack Developer">
+<meta name="twitter:description" content="17-year-old freelance full-stack web developer with 3+ years of experience.">
+
+<!-- Structured Data (JSON-LD) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Muhammad Umer",
+  "jobTitle": "Freelance Full-Stack Web Developer",
+  "url": "https://uumerarif389-bit.github.io/",
+  "email": "mailto:uumerarif913@gmail.com",
+  "sameAs": [
+    "https://github.com/uumerarif389-bit"
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Preloader -->
+<div id="loader" aria-hidden="true">
+  <div class="loader-brand"><span class="loader-dot"></span><span id="loaderBrandText">MUHAMMAD UMER</span></div>
+  <div class="loader-track"><div class="loader-fill"></div></div>
+</div>
+
+<!-- Custom Cursor -->
+<div class="cursor-dot" id="cDot"></div>
+<div class="cursor-ring" id="cRing"></div>
+
+<div id="bar"></div>
+<canvas id="particles" aria-hidden="true"></canvas>
+<div class="ambient" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="noise" aria-hidden="true"></div>
+
+<!-- Floating Pill Navbar -->
+<div class="nav-outer">
+  <nav id="navbar">
+    <a href="#top" class="brand"><span class="brand-mark" id="brandMark">M</span><span id="brandText">umer.dev</span></a>
+    <div class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#skills">Stack</a>
+      <a href="#work">Work</a>
+      <a href="#path">Journey</a>
+      <a href="#contact" class="nav-cta magnetic">Hire Me</a>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about">About</a>
+    <a href="#skills">Stack</a>
+    <a href="#work">Work</a>
+    <a href="#path">Journey</a>
+    <a href="#contact">Contact</a>
+  </div>
+</div>
+
+<div class="wrap" id="top">
+  <section class="hero">
+    <div>
+      <div class="status-pill hero-anim d1" id="statusPill"><span></span>Available for freelance projects</div>
+      <p class="hi hero-anim d2" id="heroRoleTitle">// Freelance Full-Stack Developer</p>
+      <h1 class="hero-anim d2" id="heroName">Muhammad Umer</h1>
+      <div class="role hero-anim d3">Building <em id="typed"></em><span class="caret"></span></div>
+      <p class="hero-sub hero-anim d3" id="heroSub">17-year-old full-stack developer with 3+ years of hands-on experience designing and shipping complete web applications from UI to database.</p>
+      <div class="cta hero-anim d4">
+        <a class="btn magnetic" href="#work">View Selected Work →</a>
+        <button class="btn alt magnetic" id="openContactBtn" type="button">Send a Message</button>
+      </div>
+      <div class="hero-meta hero-anim d5">
+        <span id="heroExp">3+ Years Coding</span>
+        <span>•</span>
+        <a id="heroGithub" href="https://github.com/uumerarif389-bit" target="_blank" rel="noopener noreferrer">github.com/uumerarif389-bit ↗</a>
+        <span id="heroPhoneSep" style="display:none;">•</span>
+        <a id="heroPhone" href="#" style="display:none;"></a>
+      </div>
+    </div>
+
+    <div class="tilt-stage hero-anim d4">
+      <div class="win" id="codeWin">
+        <div class="win-top">
+          <div class="dots"><i></i><i></i><i></i></div>
+          <div class="win-tabs">
+            <button class="win-tab active" data-tab="dev" type="button">developer.ts</button>
+            <button class="win-tab" data-tab="stack" type="button">stack.json</button>
+          </div>
+          <button class="copy-code-btn" id="copyCodeBtn" type="button">Copy</button>
+        </div>
+        <div class="code-body">
+          <div class="line-nums" id="lineNums"></div>
+          <pre id="code" aria-label="Developer profile summary in code"></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- Dual-Row Opposite Marquee -->
+<div class="marquee-wrap" aria-hidden="true">
+  <div class="mq-track" id="mq1"></div>
+  <div class="mq-track reverse" id="mq2"></div>
+</div>
+
+<div class="wrap">
+  <section id="about">
+    <div class="sec-head rv">
+      <div>
+        <div class="sec-kicker">01 / Profile</div>
+        <h2>About me</h2>
+      </div>
+    </div>
+    <div class="bento-about">
+      <div class="spot-card bento-panel rv">
+        <p id="aboutP1">I’m Muhammad Umer, a 17-year-old freelance full-stack web developer (12th pass) with 3 years of experience crafting end-to-end web products—covering responsive interfaces, backend APIs, databases, and cloud deployment.</p>
+        <p id="aboutP2">Right now, I’m building a full-scale e-commerce platform with clean architecture, smooth interactions, and fast performance ahead of its public launch.</p>
+        <div class="arch-flow" aria-label="Full-stack workflow">
+          <span class="arch-node">UI / Frontend</span>
+          <span class="arch-line"></span>
+          <span class="arch-node">REST APIs</span>
+          <span class="arch-line"></span>
+          <span class="arch-node">Database</span>
+          <span class="arch-line"></span>
+          <span class="arch-node">Deploy</span>
+        </div>
+      </div>
+      <div class="stats rv">
+        <div class="spot-card stat"><b id="statExp" data-n="3" data-suffix="+">0</b><span>Years Coding</span></div>
+        <div class="spot-card stat"><b id="statAge" data-n="17" data-suffix="">0</b><span>Years Old</span></div>
+        <div class="spot-card stat"><b data-n="100" data-suffix="%">0</b><span>End-to-End Stack</span></div>
+        <div class="spot-card stat"><b id="statEduVal">12th</b><span id="statEduLabel">Intermediate Pass</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="sec-head rv">
+      <div>
+        <div class="sec-kicker">02 / Capabilities</div>
+        <h2>Tech stack</h2>
+      </div>
+      <div class="filter-tabs" role="tablist" aria-label="Filter skills by category">
+        <button class="tab-btn active" data-cat="all" type="button">All</button>
+        <button class="tab-btn" data-cat="frontend" type="button">Frontend</button>
+        <button class="tab-btn" data-cat="backend" type="button">Backend</button>
+        <button class="tab-btn" data-cat="tools" type="button">Tools</button>
+      </div>
+    </div>
+    <div class="skills rv" id="sk"></div>
+  </section>
+
+  <section id="work">
+    <div class="sec-head rv">
+      <div>
+        <div class="sec-kicker">03 / Selected Work</div>
+        <h2>Featured projects</h2>
+      </div>
+    </div>
+    <div class="projects" id="projectGrid"></div>
+  </section>
+
+  <section id="path">
+    <div class="sec-head rv">
+      <div>
+        <div class="sec-kicker">04 / Background</div>
+        <h2>Journey &amp; education</h2>
+      </div>
+    </div>
+    <div class="tl-wrap" id="tlWrap">
+      <div class="tl-rail"><div class="tl-fill" id="tlFill"></div></div>
+      <div class="tl" id="timelineList"></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="spot-card contact-box rv">
+      <div class="sec-kicker">05 / Contact</div>
+      <h2>Let’s build something great</h2>
+      <a class="mail" id="contactMail" href="mailto:uumerarif913@gmail.com">uumerarif913@gmail.com</a>
+      <div class="contact-actions">
+        <button class="btn magnetic" id="copyEmailBtn" type="button">Copy Email</button>
+        <button class="btn alt magnetic" id="openContactBtn2" type="button">Write a Message</button>
+      </div>
+      <div class="socials">
+        <a class="social-link" id="contactGithub" href="https://github.com/uumerarif389-bit" target="_blank" rel="noopener noreferrer">GitHub (@uumerarif389-bit) ↗</a>
+        <a class="social-link" id="contactLinkedin" href="#" target="_blank" rel="noopener noreferrer" style="display:none;">LinkedIn ↗</a>
+        <a class="social-link" id="contactPhone" href="#" style="display:none;"></a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <span id="footerCopy">© 2026 Muhammad Umer</span>
+  <div class="footer-right">
+    <span id="footerRole">Freelance Full-Stack Web Developer</span>
+    <span class="footer-sep">·</span>
+    <a href="#admin" id="footerAdminLink" class="footer-admin-link">Admin</a>
+  </div>
+</footer>
+
+<!-- Scroll to Top Progress Button -->
+<button id="toTop" type="button" aria-label="Scroll back to top">
+  <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" id="ringProg"></circle></svg>
+  ↑
+</button>
+
+<!-- Project Detail Modal -->
+<div class="modal-backdrop" id="projModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="pmTitle">
+    <button class="modal-close" id="pmClose" type="button" aria-label="Close modal">✕</button>
+    <div class="card-badge" id="pmCat" style="margin-bottom:14px;"></div>
+    <h3 id="pmTitle"></h3>
+    <p id="pmDesc"></p>
+    <div class="tags" id="pmTags" style="margin-bottom:22px;"></div>
+    <div class="cta">
+      <button class="btn" id="pmLiveBtn" type="button">Live Preview ↗</button>
+      <button class="btn alt" id="pmCodeBtn" type="button">Source Code ↗</button>
+    </div>
+  </div>
+</div>
+
+<!-- Contact Modal -->
+<div class="modal-backdrop" id="contactModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="cmTitle">
+    <button class="modal-close" id="cmClose" type="button" aria-label="Close contact modal">✕</button>
+    <h3 id="cmTitle">Send a message</h3>
+    <p>Drop your details below — your message goes straight to <strong id="cmEmailHint">uumerarif913@gmail.com</strong>.</p>
+    <form id="contactForm">
+      <div class="form-field">
+        <label for="cName">Your Name</label>
+        <input id="cName" name="name" type="text" placeholder="Ali Khan" required>
+      </div>
+      <div class="form-field">
+        <label for="cEmail">Email Address</label>
+        <input id="cEmail" name="email" type="email" placeholder="ali@example.com" required>
+      </div>
+      <div class="form-field">
+        <label for="cMsg">Project Details</label>
+        <textarea id="cMsg" name="message" rows="3" placeholder="Tell me about your website or app..." required></textarea>
+      </div>
+      <p id="cStatus" style="display:none;font-size:13px;margin:0 0 12px;color:#38bdf8;"></p>
+      <button class="btn" id="cSubmitBtn" type="submit" style="width:100%;justify-content:center;">Send Message →</button>
+    </form>
+  </div>
+</div>
+
+<!-- Full-Screen Admin Studio (#admin or Ctrl+Shift+A) -->
+<div class="admin-overlay" id="adminOverlay" aria-hidden="true">
+
+  <!-- Login Screen -->
+  <div class="adm-login-screen" id="adminLoginScreen">
+    <div class="adm-login-card">
+      <button class="modal-close" id="adminCloseLoginBtn" type="button" aria-label="Close admin panel">✕</button>
+      <div class="sec-kicker" style="margin-bottom:6px;">Firebase Auth • #admin</div>
+      <h3>Admin Studio</h3>
+      <p>Sign in to manage your projects, live links, skills, timeline, profile details, and contact email.</p>
+
+      <div class="adm-notice" id="adminSetupNotice" style="display:none;">
+        <strong>Firebase not configured yet.</strong> Paste your free Spark Plan keys into <code>FIREBASE_CONFIG</code> in <code>script.js</code>.
+      </div>
+
+      <form id="adminLoginForm">
+        <div class="form-field">
+          <label for="admEmail">Admin Email</label>
+          <input id="admEmail" type="email" placeholder="uumerarif913@gmail.com" required>
+        </div>
+        <div class="form-field">
+          <label for="admPass">Password</label>
+          <input id="admPass" type="password" placeholder="••••••••" required>
+        </div>
+        <p id="adminLoginErr" class="adm-err" style="display:none;"></p>
+        <button class="btn" id="admLoginBtn" type="submit" style="width:100%;justify-content:center;">Sign In →</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Authenticated Full-Screen Dashboard -->
+  <div class="adm-studio" id="adminStudio" style="display:none;">
+    <!-- Sidebar -->
+    <aside class="adm-sidebar">
+      <div class="adm-sb-brand">
+        <span class="brand-mark">A</span>
+        <div>
+          <strong>Admin Studio</strong>
+          <small id="adminUserEmail">uumerarif913@gmail.com</small>
+        </div>
+      </div>
+
+      <nav class="adm-nav" aria-label="Admin sections">
+        <button class="adm-nav-btn active" data-pane="overview" type="button">
+          <span>Overview</span>
+        </button>
+        <button class="adm-nav-btn" data-pane="profile" type="button">
+          <span>Profile &amp; Hero</span>
+        </button>
+        <button class="adm-nav-btn" data-pane="about" type="button">
+          <span>About &amp; Stats</span>
+        </button>
+        <button class="adm-nav-btn" data-pane="projects" type="button">
+          <span>Projects</span>
+          <b class="adm-count" id="navCountProj">0</b>
+        </button>
+        <button class="adm-nav-btn" data-pane="skills" type="button">
+          <span>Skills &amp; Stack</span>
+          <b class="adm-count" id="navCountSkills">0</b>
+        </button>
+        <button class="adm-nav-btn" data-pane="timeline" type="button">
+          <span>Journey</span>
+          <b class="adm-count" id="navCountTl">0</b>
+        </button>
+        <button class="adm-nav-btn" data-pane="contact" type="button">
+          <span>Contact &amp; Social</span>
+        </button>
+      </nav>
+
+      <div class="adm-sb-foot">
+        <span class="adm-badge-live"><i></i>Firestore Live</span>
+        <div class="adm-sb-actions">
+          <button class="btn alt adm-sm-btn" id="adminExitBtn" type="button">← Back to Site</button>
+          <button class="btn alt adm-sm-btn adm-danger" id="adminLogoutBtn" type="button">Sign Out</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Right Column -->
+    <div class="adm-content">
+      <header class="adm-header">
+        <div>
+          <h2 id="admPageTitle">Overview</h2>
+          <p id="admPageSub">Live summary of your portfolio data and quick shortcuts.</p>
+        </div>
+        <div class="adm-header-actions">
+          <span class="adm-dirty" id="admDirtyBadge" style="display:none;">● Unsaved changes</span>
+          <span class="adm-save-status" id="adminSaveStatus"></span>
+          <button class="btn" id="adminSaveAllBtn" type="button">Save &amp; Publish</button>
+        </div>
+      </header>
+
+      <main class="adm-main" id="admMainScroll">
+        <!-- Overview Pane -->
+        <section class="adm-pane active" id="pane-overview">
+          <div class="adm-kpi-grid">
+            <div class="adm-kpi"><span>Total Projects</span><b id="ovTotalProj">0</b></div>
+            <div class="adm-kpi"><span>Live URLs Added</span><b id="ovLiveProj" style="color:#4ade80;">0</b></div>
+            <div class="adm-kpi"><span>In Progress</span><b id="ovWipProj" style="color:#fbbf24;">0</b></div>
+            <div class="adm-kpi"><span>Total Skills</span><b id="ovTotalSkills">0</b></div>
+            <div class="adm-kpi"><span>Timeline Items</span><b id="ovTotalTl">0</b></div>
+          </div>
+
+          <div class="adm-card">
+            <h3>Quick Actions</h3>
+            <p class="adm-muted">Jump straight into editing any section. Remember to click <strong>Save &amp; Publish</strong> in the top-right to push updates live to Firestore.</p>
+            <div class="adm-qa-row">
+              <button class="btn" id="qaAddProject" type="button">+ Add New Project</button>
+              <button class="btn alt" id="qaEditProfile" type="button">Edit Profile &amp; Age</button>
+              <button class="btn alt" id="qaAddSkill" type="button">Manage Skills</button>
+              <button class="btn alt" id="qaEditContact" type="button">Update Email / Phone</button>
+            </div>
+          </div>
+
+          <div class="adm-card">
+            <h3>Last Published</h3>
+            <p class="adm-muted" id="ovLastUpdated" style="margin:0;font-family:'JetBrains Mono',monospace;">Not saved yet</p>
+          </div>
+        </section>
+
+        <!-- Profile & Hero Pane -->
+        <section class="adm-pane" id="pane-profile">
+          <div class="adm-card">
+            <h3>Identity &amp; Hero Section</h3>
+            <div class="adm-grid">
+              <div class="form-field"><label for="fName">Full Name</label><input id="fName" type="text"></div>
+              <div class="form-field"><label for="fBrand">Navbar Brand</label><input id="fBrand" type="text"></div>
+              <div class="form-field"><label for="fAge">Age</label><input id="fAge" type="number" min="1" max="120"></div>
+              <div class="form-field"><label for="fRole">Role Tagline</label><input id="fRole" type="text"></div>
+            </div>
+            <div class="form-field"><label for="fStatus">Availability Pill Text</label><input id="fStatus" type="text"></div>
+            <div class="form-field"><label for="fHeroSub">Hero Summary Paragraph</label><textarea id="fHeroSub" rows="3"></textarea></div>
+            <div class="form-field"><label for="fTyping">Typing Words (comma-separated)</label><input id="fTyping" type="text"></div>
+          </div>
+        </section>
+
+        <!-- About & Stats Pane -->
+        <section class="adm-pane" id="pane-about">
+          <div class="adm-card">
+            <h3>Bio &amp; Key Numbers</h3>
+            <div class="adm-grid">
+              <div class="form-field"><label for="fYears">Years Coding (number)</label><input id="fYears" type="number" min="0" max="60"></div>
+              <div class="form-field"><label for="fYearsSuffix">Years Suffix (e.g. +)</label><input id="fYearsSuffix" type="text"></div>
+              <div class="form-field"><label for="fEduVal">Education Value (e.g. 12th)</label><input id="fEduVal" type="text"></div>
+              <div class="form-field"><label for="fEduLabel">Education Label</label><input id="fEduLabel" type="text"></div>
+            </div>
+            <div class="form-field"><label for="fAbout1">About Paragraph 1</label><textarea id="fAbout1" rows="3"></textarea></div>
+            <div class="form-field"><label for="fAbout2">About Paragraph 2</label><textarea id="fAbout2" rows="3"></textarea></div>
+          </div>
+        </section>
+
+        <!-- Projects Manager Pane -->
+        <section class="adm-pane" id="pane-projects">
+          <div class="adm-pane-toolbar">
+            <p class="adm-muted" style="margin:0;">Add new projects, paste your Live URL &amp; GitHub URL, reorder with ↑/↓, or mark as In Progress.</p>
+            <button class="btn" id="addProjectBtn" type="button">+ Add New Project</button>
+          </div>
+          <div id="adminProjectsList" class="adm-list"></div>
+        </section>
+
+        <!-- Skills Pane -->
+        <section class="adm-pane" id="pane-skills">
+          <div class="adm-card">
+            <h3>Add New Skill</h3>
+            <div class="adm-add-skill">
+              <input id="newSkillName" type="text" placeholder="e.g. TypeScript, Next.js, Docker, Firebase">
+              <select id="newSkillCat">
+                <option value="frontend">Frontend</option>
+                <option value="backend">Backend</option>
+                <option value="tools">Tools</option>
+              </select>
+              <button class="btn" id="addSkillBtn" type="button">+ Add Skill</button>
+            </div>
+            <div class="adm-skill-filters">
+              <button class="adm-skill-filter active" data-scat="all" type="button">All</button>
+              <button class="adm-skill-filter" data-scat="frontend" type="button">Frontend</button>
+              <button class="adm-skill-filter" data-scat="backend" type="button">Backend</button>
+              <button class="adm-skill-filter" data-scat="tools" type="button">Tools</button>
+            </div>
+            <div id="adminSkillsList" class="adm-skills-grid"></div>
+          </div>
+        </section>
+
+        <!-- Timeline Pane -->
+        <section class="adm-pane" id="pane-timeline">
+          <div class="adm-pane-toolbar">
+            <p class="adm-muted" style="margin:0;">Manage the milestones displayed in your Journey &amp; Education section.</p>
+            <button class="btn" id="addTimelineBtn" type="button">+ Add Milestone</button>
+          </div>
+          <div id="adminTimelineList" class="adm-list"></div>
+        </section>
+
+        <!-- Contact Pane -->
+        <section class="adm-pane" id="pane-contact">
+          <div class="adm-card">
+            <h3>Contact Info &amp; Social Links</h3>
+            <div class="adm-grid">
+              <div class="form-field"><label for="fEmail">Email Address (also updates FormSubmit)</label><input id="fEmail" type="email"></div>
+              <div class="form-field"><label for="fPhone">Phone / WhatsApp (optional)</label><input id="fPhone" type="text" placeholder="+92 300 0000000"></div>
+              <div class="form-field"><label for="fGhUser">GitHub Username</label><input id="fGhUser" type="text"></div>
+              <div class="form-field"><label for="fGhUrl">GitHub Profile URL</label><input id="fGhUrl" type="url"></div>
+            </div>
+            <div class="form-field"><label for="fLinkedinUrl">LinkedIn Profile URL (optional)</label><input id="fLinkedinUrl" type="url" placeholder="https://linkedin.com/in/your-profile"></div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- Firebase v10 Compat SDK (Free Spark Plan) -->
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js" defer></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js" defer></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js" defer></script>
+<script src="script.js" defer></script>
+</body>
+</html>
